@@ -34,13 +34,13 @@ import (
 	"golang.org/x/image/font/gofont/goregular"
 	"golang.org/x/image/font/opentype"
 
-	"github.com/yuanyu90221/xiangqi-platform/client"
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/notation"
-	"github.com/yuanyu90221/xiangqi-platform/core/play"
-	"github.com/yuanyu90221/xiangqi-platform/core/record"
-	"github.com/yuanyu90221/xiangqi-platform/core/storage"
-	"github.com/yuanyu90221/xiangqi-platform/player"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/client"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/notation"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/play"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/record"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/storage"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 )
 
 //go:embed assets/DroidSansFallbackFull.ttf

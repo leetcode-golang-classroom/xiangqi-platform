@@ -9,9 +9,9 @@ package play
 import (
 	"errors"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/record"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/record"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // ErrGameOver 表示對局已結束，無法再走子。

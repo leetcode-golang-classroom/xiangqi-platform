@@ -1,6 +1,6 @@
 package record
 
-import "github.com/yuanyu90221/xiangqi-platform/core/rules"
+import "github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 
 // Replayer 為復盤游標：以游標包裝 Timeline，支援逐手前進/後退與跳轉，
 // 並回傳當前盤面。所有移動皆夾制於 [0, Len-1]。供 GUI 與其他前端共用。

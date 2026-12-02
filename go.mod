@@ -1,4 +1,4 @@
-module github.com/yuanyu90221/xiangqi-platform
+module github.com/leetcode-golang-classroom/xiangqi-platform
 
 go 1.26.11
 

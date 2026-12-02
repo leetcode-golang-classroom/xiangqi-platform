@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
 )
 
 // ParseFEN 解析 Xiangqi FEN，回傳盤面、輪走方與計步欄位（halfmove, fullmove）。

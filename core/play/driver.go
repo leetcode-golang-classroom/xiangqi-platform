@@ -1,9 +1,9 @@
 package play
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
-	"github.com/yuanyu90221/xiangqi-platform/player"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 )
 
 // Driver 為渲染層（GUI）推進與繪製一局所需的最小面：離線的 Controller（人機）與

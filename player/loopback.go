@@ -4,7 +4,7 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
 )
 
 // ErrTransportClosed 表示傳輸端點已關閉，無法再送出走法。

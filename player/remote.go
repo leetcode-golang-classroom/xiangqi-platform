@@ -1,8 +1,8 @@
 package player
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // MoveTransport 為「傳輸中立」的遠端走法收發抽象：對局核心只依賴此介面，

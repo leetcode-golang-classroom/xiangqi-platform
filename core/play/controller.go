@@ -1,9 +1,9 @@
 package play
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
-	"github.com/yuanyu90221/xiangqi-platform/player"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 )
 
 // Controller 協調一局：持有 Session 與各方 player.Player（人類/AI/遠端），以統一迴圈推進。

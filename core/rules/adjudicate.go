@@ -1,6 +1,6 @@
 package rules
 
-import "github.com/yuanyu90221/xiangqi-platform/core/board"
+import "github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
 
 // Adjudicate 重放一段走法並裁定特殊結果：
 //   - 三次重複局面時，若某一方在其每一步都將軍對方，判該方「長將判負」。

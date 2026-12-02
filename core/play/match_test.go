@@ -3,11 +3,11 @@ package play_test
 import (
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/play"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/play"
-	"github.com/yuanyu90221/xiangqi-platform/player"
 )
 
 func TestVsComputerHumanPlaysRed(t *testing.T) {
