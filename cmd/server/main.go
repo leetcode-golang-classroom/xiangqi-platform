@@ -10,7 +10,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/yuanyu90221/xiangqi-platform/server"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/server"
 )
 
 func main() {

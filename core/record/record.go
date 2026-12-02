@@ -6,8 +6,8 @@ package record
 import (
 	"encoding/json"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // Format 為棋譜容器格式識別字串。

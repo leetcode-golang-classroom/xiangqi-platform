@@ -3,8 +3,8 @@ package player
 import (
 	"slices"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // Human 為人類玩家：實作 Player（與 Interactive），以點選狀態機

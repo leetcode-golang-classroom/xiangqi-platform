@@ -1,8 +1,8 @@
 package record
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // Recorder 於對局進行中漸進記錄棋譜：逐手附加合法走法並維護當前盤面。

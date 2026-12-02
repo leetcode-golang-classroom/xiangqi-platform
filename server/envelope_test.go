@@ -3,9 +3,9 @@ package server_test
 import (
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/server"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/server"
 )
 
 // move envelope 編碼後再解碼應等值（型別/gameId/UCCI 走法）。

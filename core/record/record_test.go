@@ -3,9 +3,9 @@ package record_test
 import (
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/record"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/core/record"
 )
 
 func TestRecorderAddAndBuild(t *testing.T) {

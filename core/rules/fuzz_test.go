@@ -2,7 +2,7 @@ package rules_test
 
 import (
 	"fmt"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 	"testing"
 )
 

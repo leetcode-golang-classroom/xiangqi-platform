@@ -3,8 +3,8 @@ package server
 import (
 	"sync"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // Conn 為單一客戶端連線的傳輸抽象：伺服器送一則 envelope 給此客戶端。

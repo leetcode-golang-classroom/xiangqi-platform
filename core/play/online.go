@@ -1,9 +1,9 @@
 package play
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
-	"github.com/yuanyu90221/xiangqi-platform/player"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 )
 
 // OnlineController 為權威伺服器對戰的客戶端驅動器。它與離線 Controller 滿足同一個 Driver

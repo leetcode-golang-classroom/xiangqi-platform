@@ -12,7 +12,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/record"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/record"
 )
 
 // Entry 為棋局清單的輕量中介資料，免於載入完整走法即可顯示。

@@ -4,10 +4,10 @@ import (
 	"sync"
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/server"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
-	"github.com/yuanyu90221/xiangqi-platform/server"
 )
 
 // fakeConn 為 server.Conn 的測試替身，記錄伺服器送來的 envelope。

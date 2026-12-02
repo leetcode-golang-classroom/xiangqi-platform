@@ -11,9 +11,9 @@ import (
 	"sync"
 
 	"github.com/coder/websocket"
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/player"
-	"github.com/yuanyu90221/xiangqi-platform/server"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/server"
 )
 
 // ErrNotMatched 表示尚未完成配對（未知 gameId），無法送出走法。

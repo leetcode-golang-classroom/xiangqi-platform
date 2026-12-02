@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // Hub 管理配對與訊息路由：將送 join 的客戶端配成房間，並依 gameId 將走法路由至 Room。

@@ -4,11 +4,11 @@ import (
 	"slices"
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/player"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
-	"github.com/yuanyu90221/xiangqi-platform/player"
 )
 
 // AI 須實作 Player 介面。

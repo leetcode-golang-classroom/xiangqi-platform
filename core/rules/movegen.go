@@ -1,7 +1,7 @@
 package rules
 
 import (
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
 )
 
 // targetFn 為單一棋子的走法產生策略：給盤面、起點與顏色，回傳擬合法目的格

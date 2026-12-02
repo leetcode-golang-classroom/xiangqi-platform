@@ -5,8 +5,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 )
 
 // 難度：以搜尋深度表示，深度越高棋力越強。

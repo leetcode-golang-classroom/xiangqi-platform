@@ -12,8 +12,8 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/notation"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/notation"
 )
 
 // boardPool 複用 Board 物件，避免 LegalMoves 每個擬合法著手都做 heap 分配。

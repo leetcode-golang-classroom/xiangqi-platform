@@ -9,12 +9,12 @@ package conformance_test
 import (
 	"testing"
 
+	"github.com/leetcode-golang-classroom/xiangqi-platform/conformance"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/board"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/record"
+	"github.com/leetcode-golang-classroom/xiangqi-platform/core/rules"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/yuanyu90221/xiangqi-platform/conformance"
-	"github.com/yuanyu90221/xiangqi-platform/core/board"
-	"github.com/yuanyu90221/xiangqi-platform/core/record"
-	"github.com/yuanyu90221/xiangqi-platform/core/rules"
 )
 
 func TestFENRoundTrip(t *testing.T) {
