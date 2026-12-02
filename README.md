@@ -90,12 +90,11 @@ go run -tags ebiten ./cmd/xiangqi                    # 啟動 GUI（需圖形環
 > 狀態列即時顯示目前「最後一手」的中文記譜。
 > 對局結束時畫面中央顯示「棋局結束」與勝方。
 
-> **⚠️ Pants + Go ≥1.24 暫時性 workaround**
-> Pants 的 Go 後端（含至 2.28.0）會設定已被 Go 1.24 移除的 `GOEXPERIMENT`，
-> 導致 `unknown GOEXPERIMENT coverageredesign`。下載 Pants venv 後請執行一次：
-> ```bash
-> ./scripts/patch-pants-go.sh   # 冪等；Pants 版本變更後需重跑；上游修復後移除
-> ```
+> **ℹ️ Pants 版本需求**
+> 專案使用 Pants 2.33.2（需 scie-pants ≥ 0.13，可用 `SCIE_BOOT=update pants` 更新啟動器），
+> 已可直接搭配 Go 1.27.x 建置，不需額外 workaround。
+> 若退回 Pants ≤ 2.28（會出現 `unknown GOEXPERIMENT coverageredesign`），
+> 才需執行 `./scripts/patch-pants-go.sh`；且 Pants ≤ 2.27 不支援 Go 1.27（link 階段失敗）。
 
 > 行動端打包（Android `.aar` / iOS `.framework`）由 `ebitenmobile bind`（gomobile）產生，為獨立步驟，不經 Pants 核心。
 
